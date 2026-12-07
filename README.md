@@ -1,4 +1,4 @@
-# 🎄 Holly: a local holiday helper agent
+# 🎄 Holly: a local holiday helper agent.
 
 Holly is a small AI agent that runs **entirely on your own computer**. It uses a small language model through [Ollama](https://ollama.com) to manage your gift list, keep an eye on your holiday budget, count down to big dates, and search your notes.
 
